@@ -1,0 +1,9 @@
+org\example\supportassistantspringai\proxy\SupportRequestProxyTest.class
+org\example\supportassistantspringai\controller\SupportRequestControllerTest.class
+org\example\supportassistantspringai\proxy\ScriptedChatModel.class
+org\example\supportassistantspringai\SupportRequestEndToEndTest.class
+org\example\supportassistantspringai\domain\SupportAnalysisSchemaTest.class
+org\example\supportassistantspringai\service\SupportRequestServiceTest.class
+org\example\supportassistantspringai\SupportAssistantSpringAiApplicationTests.class
+org\example\supportassistantspringai\proxy\SpringAiBehaviorTest.class
+org\example\supportassistantspringai\SupportRequestEndToEndTest$ScriptedModelConfig.class

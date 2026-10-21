@@ -1,0 +1,10 @@
+D:\OneDrive\Packt\Java and Spring with AI\CODE\support-assistant-spring-ai-validations\src\main\java\org\example\supportassistantspringai\controller\GlobalExceptionHandler.java
+D:\OneDrive\Packt\Java and Spring with AI\CODE\support-assistant-spring-ai-validations\src\main\java\org\example\supportassistantspringai\controller\SupportRequestController.java
+D:\OneDrive\Packt\Java and Spring with AI\CODE\support-assistant-spring-ai-validations\src\main\java\org\example\supportassistantspringai\domain\AnalyzeSupportRequest.java
+D:\OneDrive\Packt\Java and Spring with AI\CODE\support-assistant-spring-ai-validations\src\main\java\org\example\supportassistantspringai\domain\SupportAnalysis.java
+D:\OneDrive\Packt\Java and Spring with AI\CODE\support-assistant-spring-ai-validations\src\main\java\org\example\supportassistantspringai\domain\SupportCategory.java
+D:\OneDrive\Packt\Java and Spring with AI\CODE\support-assistant-spring-ai-validations\src\main\java\org\example\supportassistantspringai\domain\Urgency.java
+D:\OneDrive\Packt\Java and Spring with AI\CODE\support-assistant-spring-ai-validations\src\main\java\org\example\supportassistantspringai\proxy\InvalidModelResponseException.java
+D:\OneDrive\Packt\Java and Spring with AI\CODE\support-assistant-spring-ai-validations\src\main\java\org\example\supportassistantspringai\proxy\SupportRequestProxy.java
+D:\OneDrive\Packt\Java and Spring with AI\CODE\support-assistant-spring-ai-validations\src\main\java\org\example\supportassistantspringai\service\SupportRequestService.java
+D:\OneDrive\Packt\Java and Spring with AI\CODE\support-assistant-spring-ai-validations\src\main\java\org\example\supportassistantspringai\SupportAssistantSpringAiApplication.java

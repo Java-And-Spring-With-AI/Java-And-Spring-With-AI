@@ -1,0 +1,10 @@
+org\example\supportassistantspringai\service\SupportRequestService.class
+org\example\supportassistantspringai\domain\SupportCategory.class
+org\example\supportassistantspringai\controller\SupportRequestController.class
+org\example\supportassistantspringai\domain\Urgency.class
+org\example\supportassistantspringai\SupportAssistantSpringAiApplication.class
+org\example\supportassistantspringai\controller\GlobalExceptionHandler.class
+org\example\supportassistantspringai\domain\SupportAnalysis.class
+org\example\supportassistantspringai\domain\AnalyzeSupportRequest.class
+org\example\supportassistantspringai\proxy\SupportRequestProxy.class
+org\example\supportassistantspringai\proxy\InvalidModelResponseException.class
