@@ -1,8 +1,12 @@
 D:\OneDrive\Packt\Java and Spring with AI\CODE\support-assistant-spring-ai-validations\src\test\java\org\example\supportassistantspringai\controller\SupportRequestControllerTest.java
 D:\OneDrive\Packt\Java and Spring with AI\CODE\support-assistant-spring-ai-validations\src\test\java\org\example\supportassistantspringai\domain\SupportAnalysisSchemaTest.java
+D:\OneDrive\Packt\Java and Spring with AI\CODE\support-assistant-spring-ai-validations\src\test\java\org\example\supportassistantspringai\FactCheckingEvaluationLiveDemo.java
+D:\OneDrive\Packt\Java and Spring with AI\CODE\support-assistant-spring-ai-validations\src\test\java\org\example\supportassistantspringai\proxy\evaluators\SupportAnalysisFactCheckingEvaluatorTest.java
+D:\OneDrive\Packt\Java and Spring with AI\CODE\support-assistant-spring-ai-validations\src\test\java\org\example\supportassistantspringai\proxy\evaluators\SupportAnalysisRelevanceEvaluatorTest.java
 D:\OneDrive\Packt\Java and Spring with AI\CODE\support-assistant-spring-ai-validations\src\test\java\org\example\supportassistantspringai\proxy\ScriptedChatModel.java
 D:\OneDrive\Packt\Java and Spring with AI\CODE\support-assistant-spring-ai-validations\src\test\java\org\example\supportassistantspringai\proxy\SpringAiBehaviorTest.java
 D:\OneDrive\Packt\Java and Spring with AI\CODE\support-assistant-spring-ai-validations\src\test\java\org\example\supportassistantspringai\proxy\SupportRequestProxyTest.java
+D:\OneDrive\Packt\Java and Spring with AI\CODE\support-assistant-spring-ai-validations\src\test\java\org\example\supportassistantspringai\RelevanceEvaluationLiveDemo.java
 D:\OneDrive\Packt\Java and Spring with AI\CODE\support-assistant-spring-ai-validations\src\test\java\org\example\supportassistantspringai\service\SupportRequestServiceTest.java
 D:\OneDrive\Packt\Java and Spring with AI\CODE\support-assistant-spring-ai-validations\src\test\java\org\example\supportassistantspringai\SupportAssistantSpringAiApplicationTests.java
 D:\OneDrive\Packt\Java and Spring with AI\CODE\support-assistant-spring-ai-validations\src\test\java\org\example\supportassistantspringai\SupportRequestEndToEndTest.java

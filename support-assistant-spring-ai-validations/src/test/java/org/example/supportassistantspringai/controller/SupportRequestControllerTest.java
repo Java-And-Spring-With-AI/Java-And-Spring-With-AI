@@ -6,7 +6,7 @@ import org.example.supportassistantspringai.domain.AnalyzeSupportRequest;
 import org.example.supportassistantspringai.domain.SupportAnalysis;
 import org.example.supportassistantspringai.domain.SupportCategory;
 import org.example.supportassistantspringai.domain.Urgency;
-import org.example.supportassistantspringai.proxy.InvalidModelResponseException;
+import org.example.supportassistantspringai.proxy.exceptions.InvalidModelResponseException;
 import org.example.supportassistantspringai.service.SupportRequestService;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.params.ParameterizedTest;

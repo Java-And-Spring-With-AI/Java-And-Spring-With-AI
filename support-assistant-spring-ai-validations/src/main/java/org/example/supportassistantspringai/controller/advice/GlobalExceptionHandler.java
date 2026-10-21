@@ -1,8 +1,8 @@
-package org.example.supportassistantspringai.controller;
+package org.example.supportassistantspringai.controller.advice;
 
 import jakarta.validation.ConstraintViolation;
 import jakarta.validation.ConstraintViolationException;
-import org.example.supportassistantspringai.proxy.InvalidModelResponseException;
+import org.example.supportassistantspringai.proxy.exceptions.InvalidModelResponseException;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.context.support.DefaultMessageSourceResolvable;
