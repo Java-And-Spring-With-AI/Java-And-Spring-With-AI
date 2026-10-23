@@ -22,7 +22,7 @@ public class SupportRequestService {
 	}
 
 	public SupportAnalysis analyzeRequest(AnalyzeSupportRequest request) {
-		final Set<ConstraintViolation<AnalyzeSupportRequest>> violations = this.validator.validate(request);
+		final var violations = this.validator.validate(request);
 		if (!violations.isEmpty()) {
 			throw new ConstraintViolationException(violations);
 		}

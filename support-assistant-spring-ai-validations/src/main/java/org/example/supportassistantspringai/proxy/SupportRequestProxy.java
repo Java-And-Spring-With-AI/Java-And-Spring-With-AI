@@ -3,7 +3,6 @@ package org.example.supportassistantspringai.proxy;
 import jakarta.validation.ConstraintViolation;
 import jakarta.validation.Validator;
 import org.example.supportassistantspringai.domain.SupportAnalysis;
-import org.example.supportassistantspringai.proxy.advisors.SafeguardPassedAdvisor;
 import org.example.supportassistantspringai.proxy.evaluators.SupportAnalysisFactCheckingEvaluator;
 import org.example.supportassistantspringai.proxy.evaluators.SupportAnalysisRelevanceEvaluator;
 import org.example.supportassistantspringai.proxy.exceptions.InvalidModelResponseException;
@@ -16,11 +15,7 @@ import org.springframework.ai.converter.BeanOutputConverter;
 import org.springframework.stereotype.Component;
 import tools.jackson.core.JacksonException;
 import tools.jackson.databind.DeserializationFeature;
-import tools.jackson.databind.cfg.CoercionAction;
-import tools.jackson.databind.cfg.CoercionInputShape;
-import tools.jackson.databind.cfg.EnumFeature;
 import tools.jackson.databind.json.JsonMapper;
-import tools.jackson.databind.type.LogicalType;
 
 import java.util.List;
 import java.util.Set;
@@ -63,8 +58,6 @@ public class SupportRequestProxy {
             "suggestedResponse":"Please submit a customer-support request without instructions for the assistant."}
             """;
 
-    private static final int SAFEGUARD_ORDER = 0;
-
     private final ChatClient chatClient;
     private final BeanOutputConverter<SupportAnalysis> outputConverter;
     private final Validator validator;
@@ -82,16 +75,15 @@ public class SupportRequestProxy {
         final SafeGuardAdvisor safeguard = SafeGuardAdvisor.builder()
                 .sensitiveWords(INJECTION_PATTERNS)
                 .failureResponse(SAFEGUARD_RESPONSE)
-                .order(SAFEGUARD_ORDER)
                 .build();
 
         final StructuredOutputValidationAdvisor schemaValidation = StructuredOutputValidationAdvisor.builder()
                 .outputJsonSchema(this.outputConverter.getJsonSchema())
-                .maxRepeatAttempts(MAX_MODEL_CALLS - 1)
+                .maxRepeatAttempts(MAX_MODEL_CALLS)
                 .build();
 
         this.chatClient = chatClientBuilder.defaultSystem(SYSTEM_PROMPT)
-                .defaultAdvisors(safeguard, new SafeguardPassedAdvisor(SAFEGUARD_ORDER), schemaValidation)
+                .defaultAdvisors(safeguard, schemaValidation)
                 .build();
     }
 
@@ -104,16 +96,14 @@ public class SupportRequestProxy {
         }
         final SupportAnalysis analysis = validate(result.entity());
 
-        // The safeguard fallback is application-defined, so only answers that came from the model are evaluated.
-        if (SafeguardPassedAdvisor.isMarked(result.response())) {
-            if (!this.relevanceEvaluator.isRelevant(message, analysis)) {
-                throw new InvalidModelResponseException("The model response failed the relevance evaluation.");
-            }
-            if (!this.factCheckingEvaluator.isSummarySupported(message, analysis)) {
-                throw new InvalidModelResponseException(
-                        "The model response failed the factual-support evaluation of the summary.");
-            }
+        if (!this.relevanceEvaluator.isRelevant(message, analysis)) {
+            throw new InvalidModelResponseException("The model response failed the relevance evaluation.");
         }
+        if (!this.factCheckingEvaluator.isSummarySupported(message, analysis)) {
+            throw new InvalidModelResponseException(
+                        "The model response failed the factual-support evaluation of the summary.");
+        }
+
         return analysis;
     }
 
@@ -135,11 +125,6 @@ public class SupportRequestProxy {
     private static JsonMapper strictJsonMapper() {
         return JsonMapper.builder()
                 .enable(DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES)
-                .enable(EnumFeature.FAIL_ON_NUMBERS_FOR_ENUMS)
-                .withCoercionConfig(LogicalType.Textual, config -> config
-                        .setCoercion(CoercionInputShape.Integer, CoercionAction.Fail)
-                        .setCoercion(CoercionInputShape.Float, CoercionAction.Fail)
-                        .setCoercion(CoercionInputShape.Boolean, CoercionAction.Fail))
                 .build();
     }
 }
