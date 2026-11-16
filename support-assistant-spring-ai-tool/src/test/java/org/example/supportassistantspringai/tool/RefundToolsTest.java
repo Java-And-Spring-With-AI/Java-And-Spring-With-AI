@@ -3,6 +3,7 @@ package org.example.supportassistantspringai.tool;
 import org.example.supportassistantspringai.domain.Refund;
 import org.example.supportassistantspringai.domain.RefundStatus;
 import org.example.supportassistantspringai.repository.RefundRepository;
+import org.example.supportassistantspringai.repository.RefundReviewRequestRepository;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 
@@ -23,7 +24,7 @@ class RefundToolsTest {
 	@BeforeEach
 	void setUp() {
 		this.refundRepository = mock(RefundRepository.class);
-		this.refundTools = new RefundTools(this.refundRepository);
+		this.refundTools = new RefundTools(this.refundRepository, mock(RefundReviewRequestRepository.class));
 	}
 
 	@Test
@@ -61,12 +62,4 @@ class RefundToolsTest {
 		verify(this.refundRepository, never()).findById(org.mockito.ArgumentMatchers.any());
 	}
 
-	@Test
-	void detectsOnlyCompleteWholeTokenIdsInMessages() {
-		assertThat(RefundTools.containsRefundId("Status of RF-1042?")).isTrue();
-		assertThat(RefundTools.containsRefundId("Status of RF-10420?")).isFalse();
-		assertThat(RefundTools.containsRefundId("Status of XRF-1042?")).isFalse();
-		assertThat(RefundTools.containsRefundId("Status of rf-1042?")).isFalse();
-		assertThat(RefundTools.containsRefundId(null)).isFalse();
-	}
 }

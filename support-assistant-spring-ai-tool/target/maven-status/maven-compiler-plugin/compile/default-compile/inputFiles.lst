@@ -3,6 +3,7 @@ D:\OneDrive\Packt\Java and Spring with AI\CODE\support-assistant-spring-ai-tool\
 D:\OneDrive\Packt\Java and Spring with AI\CODE\support-assistant-spring-ai-tool\src\main\java\org\example\supportassistantspringai\controller\SupportRequestController.java
 D:\OneDrive\Packt\Java and Spring with AI\CODE\support-assistant-spring-ai-tool\src\main\java\org\example\supportassistantspringai\domain\AnalyzeSupportRequest.java
 D:\OneDrive\Packt\Java and Spring with AI\CODE\support-assistant-spring-ai-tool\src\main\java\org\example\supportassistantspringai\domain\Refund.java
+D:\OneDrive\Packt\Java and Spring with AI\CODE\support-assistant-spring-ai-tool\src\main\java\org\example\supportassistantspringai\domain\RefundReviewRequest.java
 D:\OneDrive\Packt\Java and Spring with AI\CODE\support-assistant-spring-ai-tool\src\main\java\org\example\supportassistantspringai\domain\RefundStatus.java
 D:\OneDrive\Packt\Java and Spring with AI\CODE\support-assistant-spring-ai-tool\src\main\java\org\example\supportassistantspringai\domain\SupportAnalysis.java
 D:\OneDrive\Packt\Java and Spring with AI\CODE\support-assistant-spring-ai-tool\src\main\java\org\example\supportassistantspringai\domain\SupportCategory.java
@@ -15,6 +16,7 @@ D:\OneDrive\Packt\Java and Spring with AI\CODE\support-assistant-spring-ai-tool\
 D:\OneDrive\Packt\Java and Spring with AI\CODE\support-assistant-spring-ai-tool\src\main\java\org\example\supportassistantspringai\proxy\exceptions\RelevanceEvaluationException.java
 D:\OneDrive\Packt\Java and Spring with AI\CODE\support-assistant-spring-ai-tool\src\main\java\org\example\supportassistantspringai\proxy\SupportRequestProxy.java
 D:\OneDrive\Packt\Java and Spring with AI\CODE\support-assistant-spring-ai-tool\src\main\java\org\example\supportassistantspringai\repository\RefundRepository.java
+D:\OneDrive\Packt\Java and Spring with AI\CODE\support-assistant-spring-ai-tool\src\main\java\org\example\supportassistantspringai\repository\RefundReviewRequestRepository.java
 D:\OneDrive\Packt\Java and Spring with AI\CODE\support-assistant-spring-ai-tool\src\main\java\org\example\supportassistantspringai\service\KnowledgeBaseService.java
 D:\OneDrive\Packt\Java and Spring with AI\CODE\support-assistant-spring-ai-tool\src\main\java\org\example\supportassistantspringai\service\SupportRequestService.java
 D:\OneDrive\Packt\Java and Spring with AI\CODE\support-assistant-spring-ai-tool\src\main\java\org\example\supportassistantspringai\SupportAssistantSpringAiApplication.java
