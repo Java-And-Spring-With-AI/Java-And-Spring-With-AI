@@ -1,0 +1,14 @@
+Billing Policy
+
+Subscriptions are charged automatically
+according to the selected billing cycle.
+
+Customers can update their payment methods
+through their account settings.
+
+If a customer notices an incorrect charge,
+they should contact support with the
+transaction date and amount.
+
+Billing disputes are reviewed within
+3 business days.
